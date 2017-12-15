@@ -49,4 +49,4 @@ var options = {
 ```
 
 ### capture
-Capture an image based on current options.  Will call GetBase64Data handler and return data there.
+Capture an image based on current options.  This will execute the GetBase64Data handler and return data to the callback function you provide.
