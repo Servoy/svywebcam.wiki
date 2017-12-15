@@ -46,3 +46,7 @@ var options = {
 		swf_url: '',
 		timeout: 0
 	`}
+```
+
+### capture
+Capture an image based on current options.  Will call GetBase64Data handler and return data there.
