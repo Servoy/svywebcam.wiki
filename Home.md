@@ -10,15 +10,16 @@ If you would like to see the component in an example install the included soluti
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svywebcam section.
 
-//setup an event handler for getBase64Data for the component.  This is a callback function that will return data of snapshots.
+You can the setup an event handler for getBase64Data.  This is a callback function that will return data of snapshots.
 
-//You can then call the api method setOptions to change how the snapshot will look like.
-elements.webcam.setOptions(options);
-```
+Call the method setOptions to set the webcam options for when a shot is taken.
 
-//Finally capture an image using capture.  This will call the getBase64Data handler and return your data.
-elements.webcam.capture();
-```
+`elements.webcam.setOptions(options);`
+
+Finally capture an image using capture.  This will execute the getBase64Data handler and return your data.
+
+`elements.webcam.capture();`
+
 
 # API Documentation 
 
@@ -32,5 +33,16 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
 
-Default options : 
+Default options:
 
+`var options = {`
+		`mirror: true,`
+		`quality: 1,`
+		`retry_success: false,`
+		`scale: 1,`
+		`shutter: false,`
+		`shutter_ogg_url: '',`
+		`shutter_mp3_url: '',`
+		`swf_url: '',`
+		`timeout: 0`
+	`}`
