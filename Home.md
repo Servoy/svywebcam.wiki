@@ -36,15 +36,15 @@ Object| option | options object | Required
 Default Options:
 ```
 var options = {
-		mirror: false,
-		quality: 1,
+		mirror: false, //mirror image
+		quality: 1, // 0-1 quality of image
 		retry_success: false,
-		scale: 1,
-		shutter: false,
-		shutter_ogg_url: '',
-		shutter_mp3_url: '',
+		scale: 1, //scale of image
+		shutter: false, //use a shutter sound
+		shutter_ogg_url: '', //audio location
+		shutter_mp3_url: '', //audio location
 		swf_url: '',
-		timeout: 0
+		timeout: 0 //how many seconds to wait before take a shot
 	`}
 ```
 
