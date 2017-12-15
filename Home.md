@@ -10,7 +10,7 @@ If you would like to see the component in an example install the included soluti
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svywebcam section.
 
-You can the setup an event handler for getBase64Data.  This is a callback function that will return data of snapshots.
+You can the setup an event handler for getBase64Data.  This is a callback function that will return data from the snapshot.
 
 Call the method setOptions to set the webcam options for when a shot is taken.
 
