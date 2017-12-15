@@ -9,3 +9,23 @@ If you would like to see the component in an example install the included soluti
 
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svywebcam section.
+
+//You can then call the api to set the options
+elements.webcam.setOptions(options);
+```
+
+//Capture an image and utilize the callback function to return data
+eelements.webcam.capture(options);
+```
+
+# API Documentation 
+
+## Method Summary
+### setOptions
+Setup the component's options.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Object| option | options object | Required
