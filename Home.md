@@ -33,16 +33,16 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
 
-Defaults:
-
-`var options = {`
-		`mirror: false,`
-		`quality: 1,`
-		`retry_success: false,`
-		`scale: 1,`
-		`shutter: false,`
-		`shutter_ogg_url: '',`
-		`shutter_mp3_url: '',`
-		`swf_url: '',`
-		`timeout: 0`
-	`}`
+Default Options:
+```
+var options = {
+		mirror: false,
+		quality: 1,
+		retry_success: false,
+		scale: 1,
+		shutter: false,
+		shutter_ogg_url: '',
+		shutter_mp3_url: '',
+		swf_url: '',
+		timeout: 0
+	`}
