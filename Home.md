@@ -10,12 +10,14 @@ If you would like to see the component in an example install the included soluti
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svywebcam section.
 
-//You can then call the api to set the options
+//setup an event handler for getBase64Data for the component.  This is a callback function that will return data of snapshots.
+
+//You can then call the api method setOptions to change how the snapshot will look like.
 elements.webcam.setOptions(options);
 ```
 
-//Capture an image and utilize the callback function to return data
-eelements.webcam.capture(options);
+//Finally capture an image using capture.  This will call the getBase64Data handler and return your data.
+elements.webcam.capture();
 ```
 
 # API Documentation 
@@ -29,3 +31,6 @@ Setup the component's options.
 Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
+
+Default options : 
+
