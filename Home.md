@@ -33,10 +33,10 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
 
-Default options:
+Defaults:
 
 `var options = {`
-		`mirror: true,`
+		`mirror: false,`
 		`quality: 1,`
 		`retry_success: false,`
 		`scale: 1,`
