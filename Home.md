@@ -1,6 +1,6 @@
 Welcome to the svywebcam wiki!
 
-This wiki provides comprehensive documentation for using the **svywebcam** web-component, which allows you to utilize the browser's webcam within Servoy's NGClient.  The component is based of the [jpeg_camera](https://github.com/amw/jpeg_camera) project.
+This wiki provides comprehensive documentation for using the **svywebcam** web-component, which allows you to utilize the browser's webcam within Servoy's NGClient.  The component is based off the [jpeg_camera](https://github.com/amw/jpeg_camera) project.
 
 # Getting Started
 First import the component using one of the release [binaries](https://github.com/Servoy/svywebcam/releases) or via Servoy's Web Package Manager.
