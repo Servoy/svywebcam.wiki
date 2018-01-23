@@ -5,7 +5,7 @@ This wiki provides comprehensive documentation for using the **svywebcam** web-c
 # Getting Started
 First import the component using one of the release [binaries](https://github.com/Servoy/svywebcam/releases) or via Servoy's Web Package Manager.
 
-If you would like to see the component in an example install the included solution, [webCamExample.servoy](https://github.com/Servoy/svywebcam/releases).
+If you would like to see the component in an example - install the included sample solution, [webCamExample.servoy](https://github.com/Servoy/svywebcam/releases).
 
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svywebcam section.
