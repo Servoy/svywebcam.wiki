@@ -16,6 +16,8 @@ Finally capture an image using capture.  This will capture a shot and if success
 
 `elements.webcam.capture();`
 
+### Known Issues
+There is currently an issue OSX and Safari Browsers preventing the component to initialize as expected.
 
 # API Documentation 
 
@@ -46,6 +48,3 @@ var options = {
 
 ### capture
 Capture an image based on current options.  If successful this will execute the GetBase64Data handler and return data to the callback function you provide.
-
-### Known Issues
-There is currently an issue OSX and Safari Browsers preventing the component to initialize as expected.
