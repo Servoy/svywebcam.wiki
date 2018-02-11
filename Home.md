@@ -17,7 +17,7 @@ Finally capture an image using capture.  This will capture a shot and if success
 `elements.webcam.capture();`
 
 # Known Issues
-There is currently an issue OSX and Safari Browsers preventing the component to initialize as expected.
+There is currently an issue with OSX and Safari Browsers preventing the component to initialize as expected.
 
 # API Documentation 
 
