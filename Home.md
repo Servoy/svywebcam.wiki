@@ -20,6 +20,8 @@ Finally capture an image using capture.  This will capture a shot and if success
 There is currently an issue with OSX and Safari Browsers preventing the component to initialize as expected.
 If you are having an issue with this, please try adding the flash plugin and using that instead.
 
+iOS requires that you have an HTTPS connection to use this component.
+
 # API Documentation 
 
 ## Method Summary
