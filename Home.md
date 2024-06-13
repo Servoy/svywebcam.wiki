@@ -46,7 +46,7 @@ var options = {
 		shutter_mp3_url: '', //audio location
 		swf_url: '',
 		timeout: 0, //how many seconds to wait before take a shot
-                facingMode: 'user' or 'environment' // **user** is front camera, **environment** is back camera
+                facingMode: 'user' or 'environment' // user - front camera, environment - back camera
 	`}
 ```
 
